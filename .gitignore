@@ -1,0 +1,5 @@
+.DS_Store
+.venv/
+__pycache__/
+docs/Freight_Rate_ML_Assessment.pdf
+docs/presentation.html
